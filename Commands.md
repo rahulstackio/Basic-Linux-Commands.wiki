@@ -4,3 +4,7 @@
 Transferring a file from one server to another
 <img width="1486" height="347" alt="image" src="https://github.com/user-attachments/assets/00afa40b-5f6f-4a45-a817-4ba703139064" />
 
+Checking the Process list of the Server Machine
+<img width="1492" height="673" alt="image" src="https://github.com/user-attachments/assets/add7c85f-d0be-4113-bd0f-eb934ce3460c" />
+
+
